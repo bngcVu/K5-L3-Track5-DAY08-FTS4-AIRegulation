@@ -1,7 +1,7 @@
 # TEAM · Track 5 · Day 08
 
 - **Tên nhóm:** FTS4
-- **Lớp**
+- **Lớp:** K5 · L3 · Track 5
 - **Nhóm đọc chéo ma trận nghĩa vụ của chúng tôi**
 
 ## Thành viên
@@ -47,5 +47,5 @@ Mỗi bạn sao chép mục dưới đây và ghi một việc cụ thể mình 
 
 ### @bngcVu
 
-- Việc đã làm:
-- Điều học được:
+- Việc đã làm: Cùng trợ lý AI soạn hai ca biên `U02` SafeScore và `U06` Phát hiện gian lận trong `ngay-08/tranh-luan.md` (lập luận hai phía, giả định, câu hỏi cho Pháp chế) và `ngay-08/lab-8.md` (ba câu hỏi, nguồn điều luật); điền mục "Tuân thủ pháp luật về AI" và chép mục "Quản trị AI" từ fork Ngày 7 vào `capstone/van-hanh/charter-v0.md`; hoàn thiện `TEAM.md`; chạy `python -m labkit --capstone` để kiểm tra hình thức toàn bài.
+- Điều học được: Cùng một hệ thống có thể xếp rất khác nhau tùy giả định thiết kế: Phát hiện gian lận là `CAO` theo EU khi tự khóa tài khoản và giữ tiền, nhưng chỉ là `TOI_THIEU` nếu có người rà soát độc lập trước khi tác động tới tài xế. Vì vậy hồ sơ phân loại phải ghi rõ giả định, và mức `THAP` theo luật Việt Nam không có nghĩa là hết nghĩa vụ, vì Luật 91/2025 và Bộ luật Lao động vẫn áp dụng.
