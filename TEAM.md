@@ -42,8 +42,8 @@ Mỗi bạn sao chép mục dưới đây và ghi một việc cụ thể mình 
 
 ### @LETHESHIYING
 
-- Việc đã làm:
-- Điều học được:
+- Việc đã làm: Cùng trợ lý AI hoàn thành ánh xạ N1–N8 vào bốn chức năng NIST; điền quyết định và điều kiện U01–U10; thay danh mục FTS4 Ngày 7 và lập phân loại cho 10 hệ thống AI trong capstone/khung-ai/xep-loai-rui-ro.csv; chạy ba script Role 3. Các tháng hạn là mục tiêu nội bộ đề xuất vì dữ liệu chưa nêu ngày mở Ba Lan.
+- Điều học được: NIST AI RMF dùng GOVERN để đặt chính sách và trách nhiệm, MAP để hiểu bối cảnh, MEASURE để kiểm tra rủi ro và MANAGE để xử lý; cùng một hệ thống có thể khác mức theo từng luật vì EU phân loại theo mục đích sử dụng còn Việt Nam dựa nhiều vào danh mục lĩnh vực và mức độ người dùng nhận biết AI.
 
 ### @bngcVu
 
