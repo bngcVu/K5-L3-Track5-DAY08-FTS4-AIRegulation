@@ -37,8 +37,8 @@ Mỗi bạn sao chép mục dưới đây và ghi một việc cụ thể mình 
 
 ### @emvuthosan
 
-- Việc đã làm:
-- Điều học được:
+- Việc đã làm: Hoàn thành `ngay-08/so-sanh.csv` (S1–S3): chấm điểm tín dụng xếp CAO ở cả EU (Phụ lục III điểm 5(b)) và Việt Nam (QĐ 33/2026, lĩnh vực Ngân hàng); trợ lý ảo cho tài xế xếp MINH_BACH ở EU và TRUNG_BINH ở Việt Nam; dự báo nhu cầu xếp TOI_THIEU và THAP. Điền `muc_vn`, `can_cu_vn`, `nghia_vu_vn` cho U01–U10 trong `ngay-08/ma-tran.csv`, chạy `python scripts/kiem_so_sanh.py` không còn `✗` và không còn `!`.
+- Điều học được: Luật AI Việt Nam xếp mức cao theo danh mục lĩnh vực (QĐ 33/2026), còn EU xếp theo mục đích sử dụng. Vì vậy tuyển dụng và chấm điểm tài xế (DriverFast, SafeScore) là rủi ro cao ở EU nhưng chỉ là mức thấp ở Việt Nam; nhưng Luật 91/2025 về dữ liệu cá nhân và Bộ luật Lao động vẫn áp dụng ở mọi mức.
 
 ### @LETHESHIYING
 
